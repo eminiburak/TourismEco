@@ -1,0 +1,10 @@
+@use 'variables';
+@use 'mixins';
+
+.u-rounded-md { border-radius: variables.$radius-md; }
+.u-rounded-lg { border-radius: variables.$radius-lg; }
+
+.u-shadow-sm { box-shadow: variables.$shadow-sm; }
+.u-shadow-md { box-shadow: variables.$shadow-md; }
+
+.u-transition { @include mixins.transition(all, 250ms, ease); } 

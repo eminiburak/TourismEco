@@ -1,0 +1,24 @@
+@use 'variables';
+@use 'mixins';
+@use 'components';
+@use 'utilities';
+
+:root {
+  --brand-primary: #{variables.$brand-primary};
+  --brand-accent: #{variables.$brand-accent};
+  --brand-dark: #{variables.$brand-dark};
+  --brand-light: #{variables.$brand-light};
+}
+
+.header, .footer {
+  background-color: variables.$brand-dark;
+}
+
+.btn-primary {
+  background-color: variables.$brand-primary;
+  border-color: variables.$brand-primary;
+  &:hover {
+    background-color: mixins.shade(variables.$brand-primary, 8%);
+    border-color: mixins.shade(variables.$brand-primary, 8%);
+  }
+} 

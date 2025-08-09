@@ -1,0 +1,60 @@
+.service-card {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 220px;
+}
+
+.price {
+  color: #ff7a59;
+  font-weight: 700;
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.u-rounded-md {
+  border-radius: 0.5rem;
+}
+
+.u-rounded-lg {
+  border-radius: 1rem;
+}
+
+.u-shadow-sm {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.u-shadow-md {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.u-transition {
+  transition: all 250ms ease;
+}
+
+:root {
+  --brand-primary: #0d6efd;
+  --brand-accent: #ff7a59;
+  --brand-dark: #0f172a;
+  --brand-light: #f8fafc;
+}
+
+.header, .footer {
+  background-color: #0f172a;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+.btn-primary:hover {
+  background-color: rgb(2.0059016393, 99.2921311475, 242.7140983607);
+  border-color: rgb(2.0059016393, 99.2921311475, 242.7140983607);
+}

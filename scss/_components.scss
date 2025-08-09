@@ -1,0 +1,21 @@
+@use 'variables';
+@use 'mixins';
+
+.service-card {
+  @include mixins.card-surface;
+  overflow: hidden;
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 220px;
+}
+
+.price {
+  color: variables.$brand-accent;
+  font-weight: 700;
+}
+
+.navbar-brand {
+  font-weight: 700;
+} 

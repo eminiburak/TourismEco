@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Tropical Paradise Getaway",
+    "description": "Experience the ultimate tropical vacation with pristine beaches, crystal clear waters, and luxury accommodations.",
+    "price": 1299.99,
+    "photo": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Mountain Adventure Expedition",
+    "description": "Embark on an exciting mountain adventure with hiking, climbing, and breathtaking views.",
+    "price": 899.99,
+    "photo": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2074&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Cultural Heritage Tour",
+    "description": "Immerse yourself in rich cultural experiences with guided tours of historical sites and local traditions.",
+    "price": 649.99,
+    "photo": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80"
+  }
+] 

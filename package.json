@@ -1,0 +1,13 @@
+{
+  "name": "tourism-ecommerce-reservation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tourism Ecommerce Reservation System",
+  "scripts": {
+    "sass:build": "sass scss/main.scss dist/main.css --no-source-map --style=expanded",
+    "sass:watch": "sass --watch scss/main.scss:dist/main.css --style=expanded"
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+} 

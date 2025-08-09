@@ -1,0 +1,15 @@
+@use 'sass:color';
+
+@function shade($color, $amount) {
+  @return color.scale($color, $lightness: -$amount);
+}
+
+@mixin transition($props: all, $duration: 200ms, $easing: ease) {
+  transition: $props $duration $easing;
+}
+
+@mixin card-surface {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+} 
